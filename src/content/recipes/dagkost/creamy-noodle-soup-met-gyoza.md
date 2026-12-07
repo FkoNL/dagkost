@@ -32,10 +32,11 @@ ingredients:
   - amount: 400
     unit: ml
     item: kippenbouillon
-  - amount: 150
+  - amount: 75
     unit: g
     item: noodles
-  - amount: 8
+  - amount: 100
+    unit: g
     item: kipgyoza's
   - amount: 75
     unit: g
