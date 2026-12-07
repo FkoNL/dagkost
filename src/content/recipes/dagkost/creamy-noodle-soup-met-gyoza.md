@@ -26,10 +26,10 @@ ingredients:
     item: verse gember
   - amount: 2
     item: teentjes knoflook
-  - amount: 400
+  - amount: 200
     unit: ml
     item: kokosmelk
-  - amount: 400
+  - amount: 600
     unit: ml
     item: kippenbouillon
   - amount: 75
